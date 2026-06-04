@@ -1,0 +1,96 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+/* NAVBAR */
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.nav-links{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.user{
+    background: lightblue;
+    padding: 5px 10px;
+    border-radius: 10px;
+}
+
+/* HERO */
+.hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+}
+
+.hero-text{
+    width: 50%;
+}
+
+.hero-img img{
+    width: 300px;
+}
+
+/* BUTTON */
+button{
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* ===================== */
+/* 📱 TABLET VIEW */
+@media (max-width: 768px){
+
+    .nav-links{
+        display: none; /* hide menu */
+    }
+
+    .hero{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-text{
+        width: 100%;
+    }
+
+    .hero-img img{
+        width: 200px;
+    }
+}
+
+/* ===================== */
+/* 📱 MOBILE VIEW */
+@media (max-width: 480px){
+
+    .navbar{
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .user{
+        display: none;
+    }
+
+    .hero h1{
+        font-size: 20px;
+    }
+
+    .hero-img img{
+        width: 150px;
+    }
+}
